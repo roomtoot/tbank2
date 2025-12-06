@@ -1,0 +1,59 @@
+.wrapper{
+    position: relative;
+    display: flex;
+}
+
+
+.world{
+    cursor: pointer;
+    padding: 5px 10px ;
+    background-color: black;
+    border-radius: 4px;
+    user-select: none; 
+    color: white;
+    height: 30px;
+    width: 100px;
+    text-align: center;
+    margin-left: 450px;
+    font-family: Bradley Hand, cursive;
+}
+
+
+#menu{
+ position: absolute;
+  top: 100%;
+  left: 450px;
+  transform: translateY(-10px);
+  opacity: 0;
+  visibility: hidden;
+  background-color: black;
+  border: 1px solid #ccc;
+  padding: 10px;
+  width: 200px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+  z-index: 1000;
+  color: white;
+   font-family: Bradley Hand, cursive;
+}
+
+
+
+#menu.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+
+
+.o_soo{
+  margin-left: 700px;
+  display: flex;
+}
+
+
+.h{
+  margin-left: 700px;
+  display: flex;
+}
